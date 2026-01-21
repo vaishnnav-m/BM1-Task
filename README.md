@@ -39,7 +39,7 @@ Follow these instructions to set up the project locally.
 
 1. **Clone the repository**
    ```bash
-   git clone <repository-url>
+   git clone https://github.com/vaishnnav-m/BM1-Task.git
    cd BM1-Tech-Task
    ```
 
@@ -79,20 +79,7 @@ npm run preview
 
 The application is deployed and accessible at the following URL:
 
-**[🔗 Insert Deployed Application Link Here]**
-
-### Deployment Instructions (if deploying yourself)
-
-This project can be easily deployed to platforms like **Vercel** or **Netlify**.
-
-**Vercel:**
-1. Install Vercel CLI: `npm i -g vercel`
-2. Run `vercel` in the project root.
-3. Follow the prompts (Vite settings are usually detected automatically).
-
-**Netlify:**
-1. Drag and drop the `dist` folder (created after `npm run build`) to the Netlify Drop dashboard.
-2. Or connect your Git repository and set the build command to `npm run build` and publish directory to `dist`.
+**https://bm-1-task.vercel.app/**
 
 ## 📂 Project Structure
 
@@ -105,7 +92,3 @@ src/
 ├── App.tsx          # Main Application Component
 └── main.tsx         # Entry Point
 ```
-
-## 📄 License
-
-This project is open-source and available under the [MIT License](LICENSE).
